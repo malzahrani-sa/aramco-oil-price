@@ -8,7 +8,7 @@ An interactive **business intelligence dashboard** and **financial model**, in E
 
 **[Open the live dashboard](https://malzahrani-sa.github.io/aramco-oil-price/)**
 
-By **Mohammed Alzahrani**, Data & Business Analytics · [LinkedIn](https://www.linkedin.com/in/mohammed-fahad-alzahrani)
+By **Mohammed Alzahrani**, Data & Business Analytics | Information Science · [LinkedIn](https://www.linkedin.com/in/mohammed-fahad-alzahrani)
 
 ## Findings
 
